@@ -1,0 +1,1107 @@
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>胆结石知识科普 - 了解胆结石的一切</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    
+    <!-- Tailwind 配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36BFFA',
+                        accent: '#FF7D00',
+                        neutral: '#F5F7FA',
+                        dark: '#1D2129',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-dark">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-medkit text-primary text-2xl"></i>
+                <span class="text-xl font-bold text-primary">胆结石健康科普网</span>
+            </div>
+            
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#overview" class="text-gray-700 hover:text-primary transition-colors">概述</a>
+                <a href="#causes" class="text-gray-700 hover:text-primary transition-colors">病因</a>
+                <a href="#symptoms" class="text-gray-700 hover:text-primary transition-colors">症状</a>
+                <a href="#diagnosis" class="text-gray-700 hover:text-primary transition-colors">诊断</a>
+                <a href="#treatment" class="text-gray-700 hover:text-primary transition-colors">治疗</a>
+                <a href="#prevention" class="text-gray-700 hover:text-primary transition-colors">预防</a>
+            </nav>
+            
+            <!-- 移动端菜单按钮 -->
+            <button id="menuBtn" class="md:hidden text-gray-700 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端导航菜单 -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white shadow-md">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <a href="#overview" class="text-gray-700 hover:text-primary transition-colors py-2">概述</a>
+                <a href="#causes" class="text-gray-700 hover:text-primary transition-colors py-2">病因</a>
+                <a href="#symptoms" class="text-gray-700 hover:text-primary transition-colors py-2">症状</a>
+                <a href="#diagnosis" class="text-gray-700 hover:text-primary transition-colors py-2">诊断</a>
+                <a href="#treatment" class="text-gray-700 hover:text-primary transition-colors py-2">治疗</a>
+                <a href="#prevention" class="text-gray-700 hover:text-primary transition-colors py-2">预防</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-br from-primary/5 to-secondary/10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                <div class="w-full md:w-1/2 space-y-6">
+                    <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold leading-tight text-dark">
+                        了解胆结石<br>
+                        <span class="text-primary">保护您的胆囊&nbsp; 健康</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 max-w-lg">
+                        胆结石是常见的消化系统疾病，了解其成因、症状和治疗方法，
+                        有助于您更好地预防和应对这一健康问题。
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#overview" class="px-6 py-3 bg-primary text-white rounded-lg shadow-lg hover:bg-primary/90 transition-all">
+                            开始了解 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#prevention" class="px-6 py-3 bg-white text-primary border border-primary rounded-lg hover:bg-gray-50 transition-all">
+                            预防措施
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-2xl blur-lg opacity-70"></div>
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/fc40515b84244f8c9832bfdb50af64e4~tplv-a9rns2rl98-image.image?rcl=20250902145212BB7048A2988193B166B3&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1757400737&amp;x-signature=A0hJ1VNhsiK5M6djH%2BRszLoeeSk%3D" alt="胆结石医学示意图" class="relative z-10 rounded-xl shadow-xl w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 快速事实 -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-neutral rounded-xl p-6 shadow-sm card-hover">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                            <i class="fa fa-users text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">高发人群</h3>
+                            <p class="text-gray-600">40岁以上女性风险较高</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-neutral rounded-xl p-6 shadow-sm card-hover">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                            <i class="fa fa-stethoscope text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">及时就医</h3>
+                            <p class="text-gray-600">出现剧烈腹痛需立即就诊</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-neutral rounded-xl p-6 shadow-sm card-hover">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                            <i class="fa fa-apple text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">饮食结构</h3>
+                            <p class="text-gray-600">健康饮食可有效预防胆结石</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 概述部分 -->
+    <section id="overview" class="py-16 bg-neutral">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">胆结石概述</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">了解胆结石的基本情况有助于早期发现和治疗。</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-10 items-center">
+                <div class="w-full md:w-1/2">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/560edf3e445b43cdb3d861fcd9bd6f42~tplv-a9rns2rl98-image.image?rcl=2025090214441789DC1458462EB5E78C51&amp;rk3s=8e244e95&amp;rrcfp=2609e108&amp;x-expires=1757400260&amp;x-signature=k2VnwbZMjWCFhATyaKu%2Feh96Lf8%3D" alt="胆囊结构与胆结石位置示意图" class="w-full h-auto">
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2">胆囊与胆结石</h3>
+                            <p class="text-gray-600">胆囊是位于肝脏下方的小器官，负责储存胆汁。当胆汁成分失衡时， 就可能形成结石，称为胆结石。</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/2 space-y-6">
+                    <div>
+                        <h3 class="font-bold text-xl text-primary mb-3">什么是胆结石？</h3>
+                        <p class="text-gray-700">
+                            胆结石是在胆囊或胆管内形成的固体块状物，主要由胆固醇或胆红素组成。
+                            结石大小不一，小的如沙粒，大的可达几厘米。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-bold text-xl text-primary mb-3">胆结石的类型</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fa fa-circle text-xs text-primary mt-1.5 mr-2"></i>
+                                <span><strong>胆固醇结石：</strong>最常见的类型，由胆固醇形成，通常呈黄色。</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-circle text-xs text-primary mt-1.5 mr-2"></i>
+                                <span><strong>胆色素结石：</strong>由胆红素形成，通常较小、较硬，呈深色。</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-circle text-xs text-primary mt-1.5 mr-2"></i>
+                                <span><strong>混合性结石：</strong>包含胆固醇和胆色素成分。</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-5 rounded-lg shadow-sm">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <i class="fa fa-info-circle text-primary text-xl"></i>
+                            <h4 class="font-bold">重要提示</h4>
+                        </div>
+                        <p class="text-gray-600 text-sm">
+                            许多胆结石患者没有明显症状，往往是在进行其他检查时偶然发现的。
+                            但一旦出现症状，可能需要及时治疗。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 病因部分 -->
+    <section id="causes" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">胆结石的成因</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">了解胆结石形成的原因，有助于采取有效的预防措施。</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row-reverse gap-10 items-center">
+                <div class="w-full md:w-1/2">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-primary/10 to-secondary/10 rounded-2xl blur-lg opacity-70"></div>
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/0794b68dd6444671b3420efba5c1e441~tplv-a9rns2rl98-image.image?rcl=20250902164452D10FEBFA6267072BA5AA&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1757407495&amp;x-signature=mZD%2BhASDEpXR8zL5HutQrhsWg%2BM%3D" alt="胆结石形成过程示意图" class="relative z-10 rounded-xl shadow-lg w-full h-auto">
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/2 space-y-6">
+                    <p class="text-gray-700">
+                        胆结石的形成是一个复杂的过程，通常与胆汁成分失衡有关。当胆汁中的胆固醇过饱和，
+                        或胆汁中含有过多的胆红素时，就可能形成结石。
+                    </p>
+                    
+                    <div>
+                        <h3 class="font-bold text-xl text-primary mb-3">主要风险因素</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-neutral p-4 rounded-lg">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fa fa-female text-primary"></i>
+                                    <h4 class="font-semibold">性别与年龄</h4>
+                                </div>
+                                <p class="text-gray-600 text-sm">女性患病风险高于男性，尤其是40岁以上人群</p>
+                            </div>
+                            
+                            <div class="bg-neutral p-4 rounded-lg">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fa fa-balance-scale text-primary"></i>
+                                    <h4 class="font-semibold">肥胖</h4>
+                                </div>
+                                <p class="text-gray-600 text-sm">肥胖会增加胆固醇分泌，提高结石风险</p>
+                            </div>
+                            
+                            <div class="bg-neutral p-4 rounded-lg">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fa fa-cutlery text-primary"></i>
+                                    <h4 class="font-semibold">饮食习惯</h4>
+                                </div>
+                                <p class="text-gray-600 text-sm">高胆固醇、高脂肪饮食会增加患病风险</p>
+                            </div>
+                            
+                            <div class="bg-neutral p-4 rounded-lg">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fa fa-child text-primary"></i>
+                                    <h4 class="font-semibold">妊娠</h4>
+                                </div>
+                                <p class="text-gray-600 text-sm">怀孕期间激素变化可能促进结石形成</p>
+                            </div>
+                            
+                            <div class="bg-neutral p-4 rounded-lg">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fa fa-pills text-primary"></i>
+                                    <h4 class="font-semibold">药物因素</h4>
+                                </div>
+                                <p class="text-gray-600 text-sm">长期服用避孕药或激素替代疗法</p>
+                            </div>
+                            
+                            <div class="bg-neutral p-4 rounded-lg">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fa fa-clock-o text-primary"></i>
+                                    <h4 class="font-semibold">快速减重</h4>
+                                </div>
+                                <p class="text-gray-600 text-sm">快速减重会导致胆汁成分变化</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 发病率统计图表 -->
+            <div class="mt-16 bg-neutral p-6 rounded-xl shadow-sm">
+                <h3 class="font-bold text-xl mb-6 text-center">不同人群胆结石发病率</h3>
+                <div class="h-80">
+                    <canvas id="incidenceChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 症状部分 -->
+    <section id="symptoms" class="py-16 bg-neutral">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">胆结石的症状</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">了解胆结石的常见症状，有助于早期发现和及时治疗。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-primary mb-4">典型症状</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 bg-accent/10 rounded-full flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-exclamation-triangle text-accent"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">胆绞痛</h4>
+                                    <p class="text-gray-600 text-sm">右上腹部突然出现剧烈疼痛，可能放射到背部或右肩，持续几分钟到几小时</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 bg-accent/10 rounded-full flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-fire text-accent"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">恶心呕吐</h4>
+                                    <p class="text-gray-600 text-sm">疼痛发作时常伴随恶心和呕吐</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 bg-accent/10 rounded-full flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-tint text-accent"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">黄疸</h4>
+                                    <p class="text-gray-600 text-sm">皮肤和眼白变黄，尿液颜色变深</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 bg-accent/10 rounded-full flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-thermometer-full text-accent"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">发热</h4>
+                                    <p class="text-gray-600 text-sm">如果伴随感染，可能出现发热症状</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-primary mb-4">何时需要紧急就医？</h3>
+                        <p class="text-gray-700 mb-4">出现以下情况时，应立即寻求医疗帮助：</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-red-500 mt-1 mr-2"></i>
+                                <span>剧烈腹痛持续超过6小时</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-red-500 mt-1 mr-2"></i>
+                                <span>出现黄疸症状（皮肤或眼白发黄）</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-red-500 mt-1 mr-2"></i>
+                                <span>伴随高热（体温超过38.5℃）和寒战</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-red-500 mt-1 mr-2"></i>
+                                <span>剧烈呕吐，无法进食或饮水</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="mt-6 p-4 bg-red-50 rounded-lg border border-red-100">
+                            <div class="flex items-center space-x-2 mb-2">
+                                <i class="fa fa-ambulance text-red-500"></i>
+                                <h4 class="font-semibold text-red-700">紧急提示</h4>
+                            </div>
+                            <p class="text-red-600 text-sm">
+                                上述症状可能表明胆囊感染、胆管阻塞或其他严重并发症，需要立即医疗干预。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="flex flex-col md:flex-row">
+                    <div class="w-full md:w-1/2">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/89b01d208b80406f8c5bd2da487a746a~tplv-a9rns2rl98-image.image?rcl=20250902182303F715FFAA456B4617B50D&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1757413383&amp;x-signature=K30TGfj6euej7KQo4dCv293oMKA%3D" alt="胆绞痛位置示意图" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-full md:w-1/2 p-6">
+                        <h3 class="font-bold text-xl text-primary mb-4">无症状胆结石</h3>
+                        <p class="text-gray-700 mb-4">
+                            值得注意的是，约50%-70%的胆结石患者没有任何症状，这种情况称为"无症状胆结石"。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            对于无症状的胆结石，通常不需要立即治疗，但需要定期随访观察。医生会根据具体情况，
+                            建议合适的检查频率和注意事项，一般包括：
+                        </p>
+                        <ul class="text-gray-700 mb-4 space-y-2 pl-5 list-disc">
+                            <li>定期进行腹部超声检查（通常每年一次）</li>
+                            <li>注意饮食健康，避免高脂、高胆固醇食物</li>
+                            <li>保持健康体重，避免快速减重</li>
+                            <li>出现任何疑似症状应立即就医</li>
+                        </ul>
+                        <p class="text-gray-700">
+                            即使没有症状，也应注意保持健康的生活方式，以防止结石增大或出现新的结石。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 诊断部分 -->
+    <section id="diagnosis" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">胆结石的诊断方法</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">了解胆结石的诊断手段，有助于理解医生的检查建议。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-neutral rounded-xl shadow-sm overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/a23d2caa0fcb4459b3c288e0ff75301a~tplv-a9rns2rl98-image.image?rcl=2025090218562289F844E37CC6ACCB3BF8&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1757415383&amp;x-signature=%2FI1DaApXBD1hLbOszoYoCf8l32c%3D" alt="超声检查示意图" class="w-full h-full object-cover transition-transform hover:scale-105 duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">腹部超声检查</h3>
+                        <p class="text-gray-600 text-sm">
+                            最常用的检查方法，无痛且无辐射。通过超声波可以清晰显示胆囊内的结石，
+                            准确率高达95%以上。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-neutral rounded-xl shadow-sm overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/ef289c5e462c49d6b4966f1da78a6a67~tplv-a9rns2rl98-image.image?rcl=20250902184947AB7AEA1172151C1046E9&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1757414988&amp;x-signature=WLEtmysgip8XLb5QyiPMDJ62Tqc%3D" alt="CT扫描示意图" class="w-full h-full object-cover transition-transform hover:scale-105 duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">CT扫描</h3>
+                        <p class="text-gray-600 text-sm">可以更详细地显示胆囊和胆管的情况，对于发现并发症或评估手术风险有帮助， 但对较小的结石敏感性不如超声。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-neutral rounded-xl shadow-sm overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/9789412cffe447cabe8ccfd5e5899a32~tplv-a9rns2rl98-image.image?rcl=202509021835395C1E57DDD2FBC117466F&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1757414139&amp;x-signature=rDne6e7LOHFZTkrZlpJFxSAOoF8%3D" alt="磁共振胰胆管造影示意图" class="w-full h-full object-cover transition-transform hover:scale-105 duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">磁共振胰胆管造影</h3>
+                        <p class="text-gray-600 text-sm">
+                            一种无创伤的检查方法，能清晰显示胆管系统，特别适用于怀疑有胆管结石的患者。
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-neutral rounded-xl p-6 shadow-sm">
+                <h3 class="font-bold text-xl mb-4">其他诊断方法</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-primary mb-2 flex items-center">
+                            <i class="fa fa-stethoscope mr-2"></i> 体格检查
+                        </h4>
+                        <p class="text-gray-600 text-sm">
+                            医生会按压腹部检查是否有压痛，特别是右上腹部，这可能提示胆囊炎症。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-primary mb-2 flex items-center">
+                            <i class="fa fa-flask mr-2"></i> 血液检查
+                        </h4>
+                        <p class="text-gray-600 text-sm">
+                            包括肝功能检查、白细胞计数等，有助于判断是否存在感染或肝功能异常。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-primary mb-2 flex items-center">
+                            <i class="fa fa-medkit mr-2"></i> 内镜逆行胰胆管造影
+                        </h4>
+                        <p class="text-gray-600 text-sm">
+                            一种侵入性检查，可同时进行诊断和治疗，适用于某些胆管结石患者。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-primary mb-2 flex items-center">
+                            <i class="fa fa-x-ray mr-2"></i> 口服胆囊造影
+                        </h4>
+                        <p class="text-gray-600 text-sm">
+                            较少使用的检查方法，通过口服造影剂使胆囊显影，评估胆囊功能。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 治疗部分 -->
+    <section id="treatment" class="py-16 bg-neutral">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">胆结石的治疗方法</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">胆结石的治疗方法多样，医生会根据具体情况推荐最合适的治疗方案。</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-10 mb-12">
+                <div class="w-full md:w-1/2">
+                    <div class="bg-white rounded-xl shadow-lg p-6 h-full">
+                        <h3 class="font-bold text-xl text-primary mb-4">手术治疗</h3>
+                        <p class="text-gray-700 mb-4">
+                            手术是治疗有症状胆结石的主要方法，尤其是对于反复发作的胆绞痛或胆囊炎患者。
+                        </p>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-semibold mb-2">腹腔镜胆囊切除术</h4>
+                            <p class="text-gray-600 text-sm mb-3">
+                                目前最常用的手术方式，通过几个小切口进行操作，创伤小、恢复快，
+                                大多数患者术后1-2天即可出院。
+                            </p>
+                            <img src="https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/07b198cd163346dc8c73fab5d8aa5f82~tplv-a9rns2rl98-image.image?rcl=2025090218270711324000CAE404D6508F&amp;rk3s=8e244e95&amp;rrcfp=2609e108&amp;x-expires=1757413631&amp;x-signature=pGM2J5HoQe7UkTdQVPgBgEiWxXs%3D" alt="腹腔镜胆囊切除术示意图" class="w-full h-auto rounded-lg shadow-sm">
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold mb-2">开腹胆囊切除术</h4>
+                            <p class="text-gray-600 text-sm">
+                                适用于某些复杂情况，需要较大的切口，恢复时间较长。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/2">
+                    <div class="bg-white rounded-xl shadow-lg p-6 h-full">
+                        <h3 class="font-bold text-xl text-primary mb-4">非手术治疗</h3>
+                        <p class="text-gray-700 mb-4">
+                            非手术治疗通常适用于不能或不愿接受手术的患者，以及某些特定类型的胆结石。
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-semibold mb-1">药物溶石治疗</h4>
+                                <p class="text-gray-600 text-sm">
+                                    使用胆汁酸制剂（如熊去氧胆酸）溶解胆固醇结石，需要长期服用，
+                                    成功率有限，且结石容易复发。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold mb-1">体外冲击波碎石</h4>
+                                <p class="text-gray-600 text-sm">
+                                    利用冲击波将结石击碎，使其更容易排出。适用于较小的胆固醇结石，
+                                    通常需要与药物治疗结合使用。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold mb-1">饮食调整</h4>
+                                <p class="text-gray-600 text-sm">
+                                    对于无症状的胆结石患者，通过健康饮食和生活方式调整，
+                                    可能延缓结石进展，减少症状发作风险。
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 p-4 bg-primary/5 rounded-lg border border-primary/10">
+                            <h4 class="font-semibold text-primary mb-2">治疗选择建议</h4>
+                            <p class="text-gray-600 text-sm">
+                                治疗方案的选择应根据结石大小、症状严重程度、患者整体健康状况等因素，
+                                由医生和患者共同决定。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h3 class="font-bold text-xl text-primary mb-4">术后注意事项</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold mb-2">饮食调整</h4>
+                        <p class="text-gray-600 text-sm mb-3">
+                            胆囊切除术后初期，应避免高脂、高胆固醇食物，逐渐恢复正常饮食。
+                            大多数人术后可以正常消化食物，不会有长期饮食限制。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-2">恢复期护理</h4>
+                        <p class="text-gray-600 text-sm mb-3">
+                            腹腔镜手术后1-2周可恢复正常活动，开腹手术则需要更长时间。
+                            遵循医生建议，适当休息，逐渐增加活动量。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-2">可能的术后反应</h4>
+                        <p class="text-gray-600 text-sm mb-3">
+                            少数患者术后可能出现腹泻、消化不良等症状，通常会逐渐改善。
+                            如症状持续或严重，应及时咨询医生。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-2">长期健康管理</h4>
+                        <p class="text-gray-600 text-sm mb-3">
+                            保持健康的生活方式，定期体检，有助于预防胆管结石等其他胆道疾病。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 预防部分 -->
+    <section id="prevention" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">胆结石的预防措施</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">通过健康的生活方式，可以有效降低胆结石的发生风险。研究表明，采取综合性预防措施可使胆结石风险降低40%以上。</p>
+            </div>
+            
+            <!-- 预防措施卡片组 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <!-- 健康饮食 -->
+                <div class="bg-neutral rounded-xl p-6 shadow-sm card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-5">
+                        <i class="fa fa-cutlery text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-primary mb-4">健康饮食</h3>
+                    <ul class="space-y-3 mb-4">
+                        <li class="flex items-start">
+                            <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                            <span class="text-sm">每日摄入25-30g膳食纤维，多吃燕麦、芹菜、苹果等</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                            <span class="text-sm">选择橄榄油、鱼油等健康脂肪，每日不超过25g</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                            <span class="text-sm">规律三餐，早餐尤其重要，可促进胆汁排空</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                            <span class="text-sm">减少精制糖，每日添加糖摄入不超过25g</span>
+                        </li>
+                    </ul>
+                    <div class="bg-primary/5 p-3 rounded-lg text-sm">
+                        <strong>饮食示例：</strong> 燕麦粥+坚果(早餐)、清蒸鱼+绿叶菜(午餐)、杂粮饭+豆腐(晚餐)
+                    </div>
+                </div>
+                
+                <!-- 充足饮水 -->
+                <div class="bg-neutral rounded-xl p-6 shadow-sm card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-5">
+                        <i class="fa fa-tint text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-primary mb-4">充足饮水</h3>
+                    <p class="text-gray-700 mb-4 text-sm">
+                        每天饮用1500-2000ml水，保持尿液淡黄色。充足的水分能稀释胆汁，
+                        防止胆汁浓缩形成结石。
+                    </p>
+                    <p class="text-gray-700 mb-4 text-sm">
+                        最佳选择是白开水、淡茶水，可少量多次饮用，避免一次性大量饮水。
+                    </p>
+                    
+                    <div class="mt-2 p-3 bg-primary/5 rounded-lg">
+                        <div class="flex items-center text-primary">
+                            <i class="fa fa-lightbulb-o mr-2"></i>
+                            <span class="text-sm font-medium">饮水小贴士：晨起空腹喝300ml水，餐前1小时饮水最佳</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 规律运动 -->
+                <div class="bg-neutral rounded-xl p-6 shadow-sm card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-5">
+                        <i class="fa fa-heartbeat text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-primary mb-4">规律运动</h3>
+                    <p class="text-gray-700 mb-3 text-sm">
+                        每周至少进行150分钟中等强度有氧运动，可选择：
+                    </p>
+                    <ul class="space-y-2 mb-4 text-sm">
+                        <li class="flex items-center">
+                            <i class="fa fa-angle-right text-primary mr-2"></i>
+                            <span>快走（30分钟/天，5天/周）</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-angle-right text-primary mr-2"></i>
+                            <span>游泳（30分钟/次，3-4次/周）</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-angle-right text-primary mr-2"></i>
+                            <span>骑自行车（45分钟/次，3次/周）</span>
+                        </li>
+                    </ul>
+                    <p class="text-sm text-gray-600 bg-gray-100 p-2 rounded">
+                        运动可促进胆汁流动，减少胆汁淤积，降低结石形成风险
+                    </p>
+                </div>
+                
+                <!-- 控制体重 -->
+                <div class="bg-neutral rounded-xl p-6 shadow-sm card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-5">
+                        <i class="fa fa-balance-scale text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-primary mb-4">控制体重</h3>
+                    <p class="text-gray-700 mb-3 text-sm">
+                        保持健康体重（BMI 18.5-24.9）可显著降低胆结石风险。
+                        研究显示，BMI>30的人群患病风险是正常体重者的2-3倍。
+                    </p>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start">
+                            <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>如需减重，每周减重不超过0.5-1公斤</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>避免极端节食和快速减重</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>定期监测体重，保持稳定</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- 特殊人群预防建议 -->
+            <div class="bg-gradient-to-r from-primary/5 to-secondary/10 rounded-xl p-6 md:p-8 shadow-sm">
+                <h3 class="font-bold text-xl mb-6 text-center">特殊人群的预防建议</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white p-5 rounded-lg shadow-sm card-hover">
+                        <div class="flex items-center mb-3">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                                <i class="fa fa-female text-primary"></i>
+                            </div>
+                            <h4 class="font-semibold text-primary text-lg">女性群体</h4>
+                        </div>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• 合理使用避孕药，咨询医生评估风险</li>
+                            <li>• 妊娠期间保持适度活动，控制体重增长</li>
+                            <li>• 更年期女性如需激素治疗，应权衡风险</li>
+                            <li>• 40岁以上女性建议定期体检时检查胆囊</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-5 rounded-lg shadow-sm card-hover">
+                        <div class="flex items-center mb-3">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                                <i class="fa fa-user-plus text-primary"></i>
+                            </div>
+                            <h4 class="font-semibold text-primary text-lg">肥胖人群</h4>
+                        </div>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• 制定6-12个月的渐进式减重计划</li>
+                            <li>• 结合低热量饮食和规律运动</li>
+                            <li>• 避免极低热量饮食（<800卡/天）</li>
+                            <li>• 减重期间增加膳食纤维摄入，促进胆汁排泄</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-5 rounded-lg shadow-sm card-hover">
+                        <div class="flex items-center mb-3">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                                <i class="fa fa-history text-primary"></i>
+                            </div>
+                            <h4 class="font-semibold text-primary text-lg">胆结石病史者</h4>
+                        </div>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• 每6-12个月进行一次胆囊超声检查</li>
+                            <li>• 严格控制高脂、高胆固醇食物摄入</li>
+                            <li>• 保持规律饮食，避免长时间空腹</li>
+                            <li>• 出现任何不适及时就医复查</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="py-16 bg-neutral">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">常见问题</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">解答关于胆结石的常见疑问</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-5 focus:outline-none flex justify-between items-center">
+                        <span class="font-semibold">胆囊切除后对身体有什么影响？</span>
+                        <i class="fa fa-chevron-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5">
+                        <p class="text-gray-600">
+                            胆囊切除后，胆汁会直接从肝脏分泌进入肠道，大多数人可以适应这种变化，
+                            不会对消化功能产生明显影响。少数人可能在术后初期出现轻微腹泻或消化不良，
+                            通常会在几周到几个月内逐渐改善。一般来说，胆囊切除后可以恢复正常饮食和生活。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-5 focus:outline-none flex justify-between items-center">
+                        <span class="font-semibold">胆结石会自行消失吗？</span>
+                        <i class="fa fa-chevron-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5">
+                        <p class="text-gray-600">
+                            大多数胆结石不会自行消失，反而可能随着时间逐渐增大或数量增多。
+                            少数小型胆固醇结石可能通过药物治疗溶解，但需要长期服药，且复发率较高。
+                            对于无症状的胆结石，医生可能建议定期观察而不进行积极治疗。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-5 focus:outline-none flex justify-between items-center">
+                        <span class="font-semibold">胆结石会癌变吗？</span>
+                        <i class="fa fa-chevron-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5">
+                        <p class="text-gray-600">
+                            胆结石本身不会癌变，但长期存在的胆结石可能增加胆囊癌的风险，
+                            尤其是对于病程长、结石大或伴有慢性胆囊炎的患者。不过，这种风险总体较低，
+                            胆囊癌仍然是一种相对罕见的癌症。及时治疗有症状的胆结石可以降低相关风险。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-5 focus:outline-none flex justify-between items-center">
+                        <span class="font-semibold">饮食中完全不能吃脂肪吗？</span>
+                        <i class="fa fa-chevron-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5">
+                        <p class="text-gray-600">
+                            不是的，健康的脂肪对于身体是必需的。胆结石患者应限制的是高脂肪、高胆固醇食物，
+                            如油炸食品、肥肉、动物内脏等，而不是完全避免所有脂肪。可以适量摄入健康脂肪，
+                            如橄榄油、坚果、鱼类等富含不饱和脂肪酸的食物，同时保持饮食均衡。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-5 focus:outline-none flex justify-between items-center">
+                        <span class="font-semibold">儿童也会得胆结石吗？</span>
+                        <i class="fa fa-chevron-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5">
+                        <p class="text-gray-600">
+                            虽然胆结石在儿童中不如成人常见，但确实可能发生，且近年来发病率有上升趋势，
+                            这与儿童肥胖率增加有关。其他风险因素包括某些疾病、长期禁食或静脉营养、
+                            遗传因素等。儿童胆结石的症状可能不典型，诊断时需要特别注意。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部CTA -->
+    <section class="py-16 bg-gradient-to-r from-primary to-secondary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-6">关注胆囊健康，从现在开始</h2>
+            <p class="max-w-2xl mx-auto mb-8 text-white/90">
+                如您有相关症状或疑虑，请及时咨询专业医生，获得个性化的建议和治疗方案。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#overview" class="px-6 py-3 bg-white text-primary rounded-lg shadow-lg hover:bg-gray-100 transition-all">回顾胆结石知识</a>
+                <a href="#prevention" class="px-6 py-3 bg-transparent border-2 border-white text-white rounded-lg hover:bg-white/10 transition-all">
+                    查看预防措施
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fa fa-medkit text-primary text-2xl"></i>
+                        <span class="text-xl font-bold">胆结石健康科普</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        提供专业、易懂的胆结石相关知识，帮助您了解疾病，保护胆囊健康。
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">快速导航</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#overview" class="hover:text-primary transition-colors">概述</a></li>
+                        <li><a href="#causes" class="hover:text-primary transition-colors">病因</a></li>
+                        <li><a href="#symptoms" class="hover:text-primary transition-colors">症状</a></li>
+                        <li><a href="#diagnosis" class="hover:text-primary transition-colors">诊断</a></li>
+                        <li><a href="#treatment" class="hover:text-primary transition-colors">治疗</a></li>
+                        <li><a href="#prevention" class="hover:text-primary transition-colors">预防</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">健康提示</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        本网站提供的信息仅供参考，不能替代专业医疗建议。
+                        如有健康问题，请咨询医疗专业人士。
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fa fa-weibo"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fa fa-wechat"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fa fa-youtube-play"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>© 2023 胆结石健康科普网 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="fixed bottom-6 right-6 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300">
+        <i class="fa fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuBtn.innerHTML = '<i class="fa fa-bars text-xl"></i>';
+            } else {
+                menuBtn.innerHTML = '<i class="fa fa-times text-xl"></i>';
+            }
+        });
+        
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-3');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow');
+            }
+        });
+        
+        // 返回顶部按钮
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'invisible');
+                backToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'invisible');
+                backToTopBtn.classList.remove('opacity-100', 'visible');
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // 关闭移动端菜单
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    menuBtn.innerHTML = '<i class="fa fa-bars text-xl"></i>';
+                }
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // FAQ 折叠面板
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+        faqToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const content = toggle.nextElementSibling;
+                const icon = toggle.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+                
+                // 关闭其他打开的FAQ
+                faqToggles.forEach(otherToggle => {
+                    if (otherToggle !== toggle) {
+                        const otherContent = otherToggle.nextElementSibling;
+                        const otherIcon = otherToggle.querySelector('i');
+                        
+                        if (!otherContent.classList.contains('hidden')) {
+                            otherContent.classList.add('hidden');
+                            otherIcon.classList.remove('rotate-180');
+                        }
+                    }
+                });
+            });
+        });
+        
+        // 发病率图表
+        const ctx = document.getElementById('incidenceChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['20-30岁女性', '20-30岁男性', '30-40岁女性', '30-40岁男性', '40-50岁女性', '40-50岁男性', '50岁以上女性', '50岁以上男性'],
+                datasets: [{
+                    label: '胆结石发病率 (%)',
+                    data: [3, 1, 8, 3, 15, 7, 20, 12],
+                    backgroundColor: [
+                        'rgba(22, 93, 255, 0.7)',
+                        'rgba(22, 93, 255, 0.4)',
+                        'rgba(22, 93, 255, 0.7)',
+                        'rgba(22, 93, 255, 0.4)',
+                        'rgba(22, 93, 255, 0.7)',
+                        'rgba(22, 93, 255, 0.4)',
+                        'rgba(22, 93, 255, 0.7)',
+                        'rgba(22, 93, 255, 0.4)'
+                    ],
+                    borderColor: [
+                        'rgba(22, 93, 255, 1)',
+                        'rgba(22, 93, 255, 1)',
+                        'rgba(22, 93, 255, 1)',
+                        'rgba(22, 93, 255, 1)',
+                        'rgba(22, 93, 255, 1)',
+                        'rgba(22, 93, 255, 1)',
+                        'rgba(22, 93, 255, 1)',
+                        'rgba(22, 93, 255, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: '发病率 (%)'
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return `发病率: ${context.raw}%`;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+
+</body></html>
